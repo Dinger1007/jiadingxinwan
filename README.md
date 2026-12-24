@@ -36,8 +36,7 @@
 
 打開作者提供的網址就能用，不用下載。
 
-> 網址會長得像：`https://帳號名稱.github.io/專案名稱/`
-> （作者開好 GitHub Pages 後會寫在這裡）
+> 👉 **網址：https://dinger1007.github.io/jiadingxinwan/**
 
 打開後照下面「設定 AI」做一次就好。
 
